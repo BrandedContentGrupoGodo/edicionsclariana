@@ -70,8 +70,8 @@ if (indMap) {
             selection.setAttribute("cy", marker.getAttribute("cy"));
             marker.parentNode.append(selection);
             status.textContent =
-                button.textContent === "Nova Delhi"
-                    ? "Futura oficina: Nova Delhi"
+                marker.classList.contains("ind-marker--future")
+                    ? "Futura oficina: " + button.textContent.trim()
                     : "Oficina seleccionada: " + button.textContent;
         });
     }
@@ -133,7 +133,7 @@ if (indMap) {
         cover.setAttribute("aria-label", fallback.textContent.trim());
 
         const poster = document.createElement("img");
-        poster.src = "assets/img/video-accio.png";
+        poster.src = "https://brandedcontentgrupogodo.github.io/edicionsclariana/20261212-generalitat-india-brl/assets/img/video-accio.png";
         poster.alt = "";
         poster.referrerPolicy = "no-referrer";
 
