@@ -1,0 +1,691 @@
+body {
+    margin: 0;
+}
+
+#suplement-nadal {
+    --red: #ff2929;
+    --taupe: #7f6b66;
+    --soft: #e5e1e0;
+    --pad: 24px;
+    background: #fff;
+    color: #080808;
+    font: 400 18px/1.45 "Roboto", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow: clip;
+}
+
+#suplement-nadal *,
+#suplement-nadal *::before,
+#suplement-nadal *::after {
+    box-sizing: border-box;
+}
+
+#suplement-nadal :is(h1, h2, h3, p, figure) {
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    font-family: inherit;
+    letter-spacing: normal;
+    float: none;
+}
+
+#suplement-nadal img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+#suplement-nadal a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#suplement-nadal p a[href] {
+    color: var(--red);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+#suplement-nadal :is(a, button, [tabindex]):focus-visible {
+    outline: 3px solid var(--taupe);
+    outline-offset: 5px;
+}
+
+#suplement-nadal button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#suplement-nadal .text-column {
+    width: min(700px, calc(100% - var(--pad) * 2));
+    margin-inline: auto;
+}
+
+#suplement-nadal .wide-block {
+    width: min(1050px, 100%);
+    margin-inline: auto;
+}
+
+#suplement-nadal .topbar-ajuntament {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+    padding: 14px 80px;
+    border-bottom: 1px solid #ddd;
+}
+
+#suplement-nadal .topbar-ajuntament img {
+    width: auto;
+    height: 50px;
+}
+
+#suplement-nadal .language {
+    position: absolute;
+    right: max(24px, calc((100% - 1132px) / 2));
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#suplement-nadal .hero-bcn {
+    position: relative;
+    height: clamp(480px, 56.7vw, 760px);
+    background: #422b23;
+    overflow: hidden;
+}
+
+#suplement-nadal .hero-bcn > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 64%;
+}
+
+#suplement-nadal .hero-bcn::after {
+    position: absolute;
+    inset: 45% 0 0;
+    content: "";
+    background: linear-gradient(transparent, #0008);
+}
+
+#suplement-nadal .hero-bcn__content {
+    position: absolute;
+    z-index: 1;
+    inset: auto var(--pad) 48px;
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 2px 12px #0006;
+}
+
+#suplement-nadal .hero-bcn__content > p {
+    margin-bottom: 14px;
+    font-size: clamp(20px, 2.2vw, 28px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+#suplement-nadal h1 {
+    font-size: clamp(40px, 4.8vw, 68px);
+    font-weight: 900;
+    line-height: 1.12;
+}
+
+#suplement-nadal .article-intro {
+    padding-top: 54px;
+}
+
+#suplement-nadal .standfirst {
+    margin-bottom: 46px;
+    color: #686868;
+    font-size: 25px;
+    font-weight: 300;
+    line-height: 1.3;
+}
+
+#suplement-nadal .byline {
+    margin-bottom: 32px;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+#suplement-nadal .byline :is(strong, time) {
+    display: block;
+}
+
+#suplement-nadal .prose p {
+    margin-bottom: 28px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+#suplement-nadal .prose h2 {
+    margin-bottom: 24px;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+#suplement-nadal .wide-photo {
+    width: min(1050px, 100%);
+    margin: 48px auto 60px;
+}
+
+#suplement-nadal .wide-photo > img {
+    width: 100%;
+    height: clamp(300px, 45vw, 620px);
+    object-fit: cover;
+}
+
+#suplement-nadal figcaption {
+    padding-top: 8px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.3;
+}
+
+#suplement-nadal .lights-carousel {
+    position: relative;
+    margin-block: 48px 60px;
+}
+
+#suplement-nadal .lights-carousel__viewport {
+    overflow: hidden;
+}
+
+#suplement-nadal .lights-carousel__track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+}
+
+#suplement-nadal .lights-carousel__track::-webkit-scrollbar {
+    display: none;
+}
+
+#suplement-nadal .lights-carousel__slide {
+    position: relative;
+    flex: 0 0 100%;
+    min-width: 0;
+    scroll-snap-align: start;
+}
+
+#suplement-nadal .lights-carousel__slide > img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.55;
+    object-fit: cover;
+}
+
+#suplement-nadal .lights-carousel__slide figcaption {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 28px 18px 12px;
+    background: linear-gradient(transparent, #000b);
+    color: #fff;
+}
+
+#suplement-nadal .carousel-arrow {
+    position: absolute;
+    z-index: 2;
+    top: calc(50% - 46px);
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 60px;
+    padding: 0;
+    border: 0;
+    background: #fffffff0;
+    color: #111;
+    font-size: 54px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+#suplement-nadal .carousel-arrow.is-prev {
+    left: -48px;
+}
+
+#suplement-nadal .carousel-arrow.is-next {
+    right: -48px;
+}
+
+#suplement-nadal .carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding-top: 14px;
+}
+
+#suplement-nadal .carousel-dots {
+    display: flex;
+    align-items: center;
+}
+
+#suplement-nadal .carousel-dots button {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 30px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+#suplement-nadal .carousel-dots button::after {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #c6bdbb;
+    content: "";
+}
+
+#suplement-nadal .carousel-dots [aria-current="true"]::after {
+    background: var(--red);
+}
+
+#suplement-nadal .carousel-pause {
+    min-width: 65px;
+    min-height: 32px;
+    padding: 4px 10px;
+    border: 1px solid #c6bdbb;
+    border-radius: 3px;
+    background: #fff;
+    color: #544642;
+    font-size: 13px;
+}
+
+#suplement-nadal .story-teaser {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-block: 58px;
+    background: var(--soft);
+}
+
+#suplement-nadal .story-teaser > img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+#suplement-nadal .story-teaser__copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 38px 28px;
+    text-align: center;
+}
+
+#suplement-nadal .story-teaser h2 {
+    margin-bottom: 32px;
+    color: var(--red);
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+#suplement-nadal .story-teaser.is-reversed > img {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+#suplement-nadal .story-teaser.is-reversed .story-teaser__copy {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+#suplement-nadal .red-button {
+    display: inline-flex;
+    align-items: center;
+    overflow: hidden;
+    min-height: 44px;
+    padding: 10px 24px;
+    border: 0;
+    border-radius: 16px;
+    background: var(--red);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.2;
+    box-shadow: 0 3px 8px #0005;
+}
+
+#suplement-nadal button.red-button {
+    gap: 24px;
+    padding: 0 0 0 24px;
+}
+
+#suplement-nadal .red-button > span {
+    display: grid;
+    align-self: stretch;
+    place-items: center;
+    min-width: 42px;
+    background: #b71922;
+    font-size: 38px;
+    font-weight: 300;
+    line-height: 1.15;
+}
+
+#suplement-nadal .red-button:hover {
+    background: #df171c;
+}
+
+#suplement-nadal .more-info {
+    padding-block: 30px 60px;
+    text-align: center;
+}
+
+#suplement-nadal .nadal-dialog {
+    position: fixed;
+    width: min(1050px, calc(100% - 32px));
+    max-height: calc(100dvh - 48px);
+    padding: 66px 44px 40px;
+    border: 0;
+    background: var(--soft);
+    color: #111;
+    font: 400 18px/1.45 "Roboto", Arial, sans-serif;
+    overscroll-behavior: contain;
+}
+
+#suplement-nadal .nadal-dialog::backdrop {
+    background: #000a;
+}
+
+#suplement-nadal .dialog-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--taupe);
+    color: #fff;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+#suplement-nadal .nadal-dialog > img {
+    width: 100%;
+    margin-bottom: 64px;
+}
+
+#suplement-nadal .nadal-dialog h2 {
+    margin-bottom: 26px;
+    color: var(--red);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+#suplement-nadal .nadal-dialog h3 {
+    margin-top: 28px;
+    color: var(--red);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+#suplement-nadal .nadal-dialog p {
+    margin-bottom: 22px;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+#suplement-nadal .credits-bcn {
+    padding: 30px var(--pad) 56px;
+}
+
+#suplement-nadal .credits-bcn__inner {
+    max-width: 1180px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+#suplement-nadal .credits-bcn hr {
+    margin: 0 0 28px;
+    border: 0;
+    border-top: 1px solid #111;
+}
+
+#suplement-nadal .credits-bcn p {
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+#suplement-nadal .reveal {
+    transition: opacity 700ms ease, transform 700ms ease;
+}
+
+#suplement-nadal .reveal.is-pending {
+    opacity: 0;
+    transform: translateY(24px);
+}
+
+#suplement-nadal .story-teaser.is-pending {
+    transform: translateX(-30px);
+}
+
+#suplement-nadal .story-teaser.is-reversed.is-pending {
+    transform: translateX(30px);
+}
+
+@media (min-width: 1600px) {
+    #suplement-nadal .hero-bcn {
+        height: 680px;
+    }
+
+    #suplement-nadal .wide-photo > img {
+        height: 560px;
+    }
+}
+
+@media (max-width: 1080px) {
+    #suplement-nadal .carousel-arrow.is-prev {
+        left: -16px;
+    }
+
+    #suplement-nadal .carousel-arrow.is-next {
+        right: -16px;
+    }
+}
+
+@media (max-width: 700px) {
+    #suplement-nadal {
+        --pad: 20px;
+    }
+
+    #suplement-nadal .topbar-ajuntament {
+        min-height: 68px;
+        padding-inline: 70px;
+    }
+
+    #suplement-nadal .topbar-ajuntament img {
+        height: auto;
+        max-height: 40px;
+    }
+
+    #suplement-nadal .hero-bcn {
+        height: 560px;
+        max-height: 85svh;
+    }
+
+    #suplement-nadal .hero-bcn > img {
+        object-position: 50% 50%;
+    }
+
+    #suplement-nadal .hero-bcn__content {
+        bottom: 30px;
+    }
+
+    #suplement-nadal h1 {
+        font-size: clamp(36px, 8.5vw, 48px);
+    }
+
+    #suplement-nadal .hero-bcn__content > p {
+        font-size: 19px;
+    }
+
+    #suplement-nadal .article-intro {
+        padding-top: 36px;
+    }
+
+    #suplement-nadal .standfirst {
+        margin-bottom: 36px;
+        font-size: 22px;
+    }
+
+    #suplement-nadal .wide-photo {
+        margin-block: 36px 42px;
+    }
+
+    #suplement-nadal .wide-photo > img {
+        height: auto;
+    }
+
+    #suplement-nadal .wide-photo figcaption {
+        padding-inline: var(--pad);
+    }
+
+    #suplement-nadal .lights-carousel {
+        margin-block: 36px 44px;
+    }
+
+    #suplement-nadal .lights-carousel__slide > img {
+        aspect-ratio: 1.2;
+    }
+
+    #suplement-nadal .lights-carousel__slide figcaption {
+        padding-inline: 12px;
+        font-size: 12px;
+    }
+
+    #suplement-nadal .carousel-arrow {
+        width: 34px;
+        height: 48px;
+        font-size: 42px;
+    }
+
+    #suplement-nadal .story-teaser {
+        grid-template-columns: 1fr;
+        margin-block: 42px;
+    }
+
+    #suplement-nadal .story-teaser > img {
+        min-height: 0;
+        height: auto;
+    }
+
+    #suplement-nadal .story-teaser.is-reversed > img,
+    #suplement-nadal .story-teaser.is-reversed .story-teaser__copy {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    #suplement-nadal .story-teaser h2 {
+        font-size: 30px;
+    }
+
+    #suplement-nadal .story-teaser__copy {
+        padding: 32px 20px;
+    }
+
+    #suplement-nadal .nadal-dialog {
+        padding: 62px 20px 28px;
+    }
+
+    #suplement-nadal .nadal-dialog > img {
+        margin-bottom: 36px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #suplement-nadal .reveal {
+        transition: none;
+        opacity: 1;
+        transform: none;
+    }
+}
+
+#suplement-nadal .language a { padding: 6px 3px; font-weight: 400; }
+#suplement-nadal .language a[aria-current="page"] { font-weight: 700; }
+#suplement-nadal .language a:hover { text-decoration: underline; }
+
+#suplement-nadal .nadal-video > video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #000;
+}
+
+/* Subtle neon flicker, aligned with the photograph at every viewport size. */
+#suplement-nadal .hero-bcn > .hero-bcn__light-flicker {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.92;
+    animation: nadal-neon-flicker 6s ease-in-out infinite;
+}
+@keyframes nadal-neon-flicker {
+    0%, 22%, 44%, 70%, 100% {
+        opacity: 0.60;
+        filter: brightness(1.05) drop-shadow(0 0 3px #ff153c);
+    }
+    12%, 35%, 82% {
+        opacity: 0.88;
+        filter: brightness(1.35) drop-shadow(0 0 6px #ff153c);
+    }
+    28%, 60%, 91% {
+        opacity: 0.48;
+        filter: brightness(0.95) drop-shadow(0 0 2px #ff153c);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    #suplement-nadal .hero-bcn > .hero-bcn__light-flicker {
+        animation: none;
+        opacity: 0;
+    }
+}
+
+#suplement-nadal .video-sound {
+    display: block;
+    margin: 12px 0 0 auto;
+    padding: 10px 18px;
+    border: 0;
+    background: var(--red);
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Move the photograph and neon together so their outlines stay aligned. */
+#suplement-nadal .hero-bcn > img {
+    transform-origin: center center;
+    animation: nadal-hero-zoom 26s ease-in-out infinite alternate;
+}
+#suplement-nadal .hero-bcn > .hero-bcn__light-flicker {
+    animation: nadal-neon-flicker 6s ease-in-out infinite,
+        nadal-hero-zoom 26s ease-in-out infinite alternate;
+}
+@keyframes nadal-hero-zoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.045); }
+}
+@media (prefers-reduced-motion: reduce) {
+    #suplement-nadal .hero-bcn > img {
+        animation: none;
+        transform: none;
+    }
+}
