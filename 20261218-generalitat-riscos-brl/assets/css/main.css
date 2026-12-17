@@ -1,0 +1,402 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+#rc-supplement {
+  --pale: #cfdde3;
+  --green: #0d4236;
+  --blue: #0f5772;
+  --orange: #de9a3c;
+  font:
+    18px/1.5 Arial,
+    Helvetica,
+    sans-serif;
+  color: #111;
+  background: #fff;
+  overflow: hidden;
+}
+#rc-supplement * {
+  box-sizing: border-box;
+}
+#rc-supplement :is(p, h1, h2, h3, figure) {
+  margin: 0;
+}
+#rc-supplement img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+#rc-supplement button,
+#rc-supplement input {
+  font: inherit;
+}
+#rc-supplement .rc-topbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 84px;
+  padding: 20px 85px;
+  font-size: 14px;
+}
+#rc-supplement .rc-topbar nav {
+  position: absolute;
+  right: 24px;
+}
+#rc-supplement .rc-topbar a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+#rc-supplement .rc-topbar a[aria-current] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+#rc-supplement .rc-hero {
+  position: relative;
+  height: clamp(460px, 48vw, 740px);
+  background: #555;
+}
+#rc-supplement .rc-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#rc-supplement .rc-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 40%, #000c);
+}
+#rc-supplement h1 {
+  position: absolute;
+  bottom: 40px;
+  left: 20px;
+  right: 20px;
+  color: white;
+  text-align: center;
+  font-size: clamp(36px, 4.7vw, 68px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -1px;
+}
+#rc-supplement .rc-intro {
+  background: var(--pale);
+  padding: 36px 20px;
+}
+#rc-supplement .rc-intro p {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: clamp(21px, 2.1vw, 27px);
+  line-height: 1.35;
+}
+#rc-supplement .rc-copy {
+  width: min(800px, calc(100% - 40px));
+  margin: 48px auto;
+}
+#rc-supplement .rc-start {
+  margin-top: 54px;
+}
+#rc-supplement .rc-copy p {
+  margin-bottom: 24px;
+}
+#rc-supplement .rc-copy p:last-child {
+  margin-bottom: 0;
+}
+#rc-supplement .rc-copy h2 {
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+#rc-supplement .rc-byline {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+#rc-supplement .rc-byline time {
+  font-size: 12px;
+  color: #777;
+}
+#rc-supplement .rc-photo {
+  width: min(1000px, calc(100% - 40px));
+  margin: 52px auto;
+}
+#rc-supplement .rc-photo img {
+  width: 100%;
+  aspect-ratio: 1.62;
+  object-fit: cover;
+  border-radius: 30px;
+}
+#rc-supplement figcaption {
+  font-size: 12px;
+  color: #777;
+  margin: 10px 12px 0;
+}
+#rc-supplement .rc-permission h2,
+#rc-supplement .rc-alerts h3 {
+  font-size: 18px;
+  font-weight: 400;
+  border-bottom: 1px solid #999;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  line-height: 1.35;
+}
+#rc-supplement .rc-permission-body {
+  display: grid;
+  grid-template-columns: 31% 1fr;
+  gap: 25px;
+  background: var(--green);
+  color: white;
+  padding: 28px;
+  border-radius: 0 0 32px 32px;
+  align-items: stretch;
+}
+#rc-supplement .rc-permission-body img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 68% center;
+}
+#rc-supplement .rc-permission-body p {
+  font-size: 17px;
+  line-height: 1.45;
+}
+#rc-supplement .rc-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 18px 0 32px;
+}
+#rc-supplement .rc-card {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 255px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #fff;
+  perspective: 1200px;
+  cursor: pointer;
+  text-align: center;
+  -webkit-tap-highlight-color: transparent;
+}
+#rc-supplement .rc-card-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+#rc-supplement .rc-card[aria-expanded="true"] .rc-card-inner {
+  transform: rotateY(180deg);
+}
+#rc-supplement .rc-card-front,
+#rc-supplement .rc-card-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 32px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: var(--blue);
+  padding: 22px;
+  box-shadow: 4px 5px 7px #0004;
+}
+#rc-supplement .rc-card-front {
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+#rc-supplement .rc-card-back {
+  transform: rotateY(180deg);
+  font-size: 16px;
+  line-height: 1.3;
+  padding: 18px;
+}
+#rc-supplement .rc-arrow {
+  font-size: 30px;
+  line-height: 1;
+  margin-top: 12px;
+}
+#rc-supplement .rc-heat :is(.rc-card-front, .rc-card-back) {
+  background: var(--orange);
+}
+#rc-supplement .rc-heat .rc-card-back {
+  color: #fff;
+}
+#rc-supplement :is(button, a, input):focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 6px;
+}
+#rc-supplement .rc-share {
+  text-align: center;
+  margin: 64px 20px 0;
+}
+#rc-supplement .rc-share-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid var(--blue);
+  border-radius: 50%;
+  background: white;
+  color: var(--blue);
+  cursor: pointer;
+}
+#rc-supplement .rc-share-button:hover {
+  background: var(--blue);
+  color: white;
+}
+#rc-supplement .rc-share-status {
+  font-size: 16px;
+  margin-top: 12px;
+}
+#rc-supplement .rc-share-status:empty {
+  display: none;
+}
+#rc-supplement .rc-share-fallback {
+  max-width: 550px;
+  margin: 15px auto;
+  font-size: 15px;
+}
+#rc-supplement .rc-share-fallback input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+}
+#rc-supplement .rc-credits {
+  text-align: center;
+  background: #f5f5f5;
+  padding: 30px 20px;
+  margin-top: 50px;
+  font-size: 12px;
+}
+#rc-supplement .rc-credits h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+#rc-supplement .rc-credits p {
+  margin: 6px 0;
+}
+@media (max-width: 750px) {
+  #rc-supplement .rc-card-grid {
+    gap: 12px;
+  }
+  #rc-supplement .rc-card {
+    height: 285px;
+  }
+  #rc-supplement .rc-card-front {
+    font-size: 19px;
+    padding: 14px;
+  }
+  #rc-supplement .rc-card-back {
+    font-size: 15px;
+    padding: 13px;
+  }
+}
+@media (max-width: 600px) {
+  #rc-supplement {
+    font-size: 17px;
+  }
+  #rc-supplement .rc-topbar {
+    min-height: 72px;
+    justify-content: flex-start;
+    padding: 18px 75px 18px 20px;
+    font-size: 11px;
+  }
+  #rc-supplement .rc-topbar nav {
+    right: 15px;
+  }
+  #rc-supplement .rc-hero {
+    height: 450px;
+  }
+  #rc-supplement h1 {
+    font-size: 35px;
+    bottom: 30px;
+  }
+  #rc-supplement .rc-copy h2 {
+    font-size: 25px;
+  }
+  #rc-supplement .rc-photo img {
+    border-radius: 18px;
+    aspect-ratio: 1.4;
+  }
+  #rc-supplement .rc-permission-body {
+    grid-template-columns: 1fr;
+    padding: 22px;
+    gap: 20px;
+    border-radius: 0 0 24px 24px;
+  }
+  #rc-supplement .rc-permission-body img {
+    height: 180px;
+    object-position: center;
+  }
+  #rc-supplement .rc-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  #rc-supplement .rc-card {
+    height: 300px;
+  }
+  #rc-supplement .rc-card-front {
+    font-size: 19px;
+  }
+  #rc-supplement .rc-card-back {
+    font-size: 15px;
+  }
+  #rc-supplement .rc-heat .rc-card:last-child {
+    grid-column: 1 / -1;
+    height: 220px;
+  }
+  #rc-supplement .rc-alerts h3 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 360px) {
+  #rc-supplement .rc-card-grid {
+    grid-template-columns: 1fr;
+  }
+  #rc-supplement .rc-card {
+    height: 250px;
+  }
+  #rc-supplement .rc-card-back {
+    font-size: 17px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #rc-supplement .rc-photo.is-visible {
+    animation: rc-arrive 0.9s ease-out both;
+  }
+  #rc-supplement .rc-from-left {
+    --entry: -65px;
+  }
+  #rc-supplement .rc-from-right {
+    --entry: 65px;
+  }
+  @keyframes rc-arrive {
+    from {
+      opacity: 0.2;
+      transform: translateX(var(--entry));
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #rc-supplement .rc-card-inner {
+    transition: none;
+  }
+}
