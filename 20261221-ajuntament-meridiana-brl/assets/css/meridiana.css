@@ -1,0 +1,113 @@
+body{margin:0}
+#suplement-meridiana{--pad:clamp(16px,4vw,48px);--ink:#23201f;--red:#a71919;--stone:#e5e1e0;--brown:#7f6b66;background:#fff;color:var(--ink);font:1rem/1.6 Roboto,Arial,sans-serif}
+#suplement-meridiana *{box-sizing:border-box}
+#suplement-meridiana img{display:block;width:100%;height:auto}
+#suplement-meridiana figure{margin-block:0}
+#suplement-meridiana :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#suplement-meridiana .topbar{max-width:1280px;min-height:64px;margin:auto;padding:.6rem clamp(1rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#suplement-meridiana .topbar img{width:clamp(140px,30vw,205px)}
+#suplement-meridiana .topbar nav{display:flex;gap:.6rem;font-size:.875rem}
+#suplement-meridiana .topbar a{color:inherit;text-decoration:none}
+#suplement-meridiana .topbar [aria-current]{font-weight:800;text-decoration:underline;text-underline-offset:.3em}
+#suplement-meridiana .hero{position:relative;isolation:isolate;display:grid;align-items:end;min-height:clamp(360px,57vw,740px);background:#39352c;color:#fff}
+#suplement-meridiana .hero>img,#suplement-meridiana .hero::after{position:absolute;inset:0;width:100%;height:100%}
+#suplement-meridiana .hero>img{z-index:-2;object-fit:cover;object-position:63% 55%}
+#suplement-meridiana .hero::after{content:'';z-index:-1;background:linear-gradient(transparent 30%,rgba(0,0,0,.4) 64%,rgba(0,0,0,.91))}
+#suplement-meridiana .hero-title{text-align:center;padding:3rem 1rem clamp(2rem,5vw,4rem)}
+#suplement-meridiana .hero-title p{margin:0 0 .45rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800}
+#suplement-meridiana h1{max-width:1200px;margin:auto;font-size:clamp(.9rem,5vw,5rem);line-height:1.08;letter-spacing:normal}
+#suplement-meridiana h2{margin:0 0 1rem;font-size:clamp(1.45rem,3vw,2rem);line-height:1.15}
+#suplement-meridiana .wide,#suplement-meridiana .prose{width:calc(100% - 2rem);margin:clamp(1.7rem,5vw,3.2rem) auto}
+#suplement-meridiana .wide{max-width:970px}
+#suplement-meridiana .prose{max-width:680px;font-size:clamp(1.05rem,2vw,1.2rem)}
+#suplement-meridiana .prose p{margin:0 0 1em}
+#suplement-meridiana .standfirst{font-size:clamp(1.3rem,3vw,1.85rem);line-height:1.32;font-weight:700}
+#suplement-meridiana .byline{font-size:.875rem;line-height:1.45}
+#suplement-meridiana .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;list-style:none;padding:0;margin:0}
+#suplement-meridiana .slides::-webkit-scrollbar{display:none}
+#suplement-meridiana .slides li{flex:0 0 100%;scroll-snap-align:start}
+#suplement-meridiana .slides img{aspect-ratio:3/2;object-fit:cover}
+#suplement-meridiana .gallery-controls{display:flex;align-items:center;justify-content:center;gap:.65rem;margin-top:.6rem}
+#suplement-meridiana .gallery-controls[hidden]{display:none}
+#suplement-meridiana button{font:inherit;cursor:pointer}
+#suplement-meridiana .gallery-controls button,#suplement-meridiana .close{min-height:44px;min-width:44px;border:0;color:var(--ink);background:var(--stone);border-radius:2rem;padding:.2rem .8rem}
+#suplement-meridiana .gallery-controls button[data-step]{font-size:1.5rem;line-height:1}
+#suplement-meridiana .stats dd{font-variant-numeric:tabular-nums}
+#suplement-meridiana .stats h2{text-align:center;text-transform:uppercase;font-size:1rem;letter-spacing:.07em;margin-bottom:.7rem}
+#suplement-meridiana .stats dl{display:grid;grid-template-columns:repeat(12,1fr);margin:0;border-top:4px solid var(--brown);background:var(--stone)}
+#suplement-meridiana .stats dl div{grid-column:span 3;display:flex;flex-direction:column-reverse;justify-content:start;align-items:center;padding:1rem .5rem;text-align:center}
+#suplement-meridiana .stats dl div:nth-child(-n+3){grid-column:span 4;border-bottom:1px solid #b5a8a5}
+#suplement-meridiana .stats dd{margin:0;font-size:clamp(1.35rem,4vw,2.75rem);line-height:1.1;color:var(--red);font-weight:800}
+#suplement-meridiana .stats dt{max-width:22ch;font-size:.9rem;line-height:1.24;margin-top:.3rem}
+#suplement-meridiana .related{display:grid;grid-template-columns:1fr 1fr;background:var(--stone)}
+#suplement-meridiana .related img{height:100%;max-height:320px;object-fit:cover;object-position:center 67%}
+#suplement-meridiana .related>div{align-self:center;text-align:center;padding:1.25rem}
+#suplement-meridiana .read-more{display:inline-block;padding:.5rem 1.2rem;background:var(--red);color:#fff;font-weight:700;border-radius:2rem}
+#suplement-meridiana .outro{padding-bottom:2rem}
+#suplement-meridiana dialog{width:min(680px,calc(100% - 2rem));max-height:90vh;padding:clamp(1.25rem,4vw,2.4rem);border:0;color:var(--ink);background:var(--stone)}
+#suplement-meridiana dialog::backdrop{background:rgba(0,0,0,.67)}
+#suplement-meridiana dialog form{float:right;margin:0 0 .5rem 1rem}
+#suplement-meridiana dialog figure{margin-inline:0}
+#suplement-meridiana dialog .close{background:var(--brown);color:#fff;font-size:1.5rem;line-height:1}
+#suplement-meridiana figcaption{margin-top:.3rem;color:#111;font-size:1rem;line-height:1.35;text-align:left}
+@media(max-width:560px){
+  #suplement-meridiana h1 {
+    max-width: 20ch;
+    font-size: clamp(2rem, 8.5vw, 2.85rem);
+    text-wrap: balance;
+  }
+  #suplement-meridiana h1 br { display: none; }
+  #suplement-meridiana .stats dl{grid-template-columns:repeat(2,1fr)}
+  #suplement-meridiana .stats dl div,#suplement-meridiana .stats dl div:nth-child(-n+3){grid-column:auto;border-bottom:1px solid #b5a8a5}
+  #suplement-meridiana .stats dl div:last-child{grid-column:span 2;border-bottom:0}
+  #suplement-meridiana .related{grid-template-columns:1fr}
+  #suplement-meridiana .related img{max-height:220px}
+}
+
+#suplement-meridiana .gallery-controls { flex-wrap: wrap; }
+#suplement-meridiana .gallery-dots { display: flex; }
+#suplement-meridiana .gallery-dots button {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  min-height: 44px;
+  padding: 0;
+  background: transparent;
+}
+#suplement-meridiana .gallery-dots button::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--brown);
+  border-radius: 50%;
+}
+#suplement-meridiana .gallery-dots [aria-current]::before {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+#suplement-meridiana .credits-bcn {
+    padding: 30px var(--pad) 56px;
+}
+
+#suplement-meridiana .credits-bcn__inner {
+    max-width: 1180px;
+    margin-inline: auto;
+    text-align: center;
+}
+
+#suplement-meridiana .credits-bcn hr {
+    margin: 0 0 28px;
+    border: 0;
+    border-top: 1px solid #111;
+}
+
+#suplement-meridiana .credits-bcn p {
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+#suplement-meridiana .photo-credit { font-size: .8125rem; }
+
+#suplement-meridiana .credits-roles { display: block; max-width: 76ch; margin-inline: auto; text-wrap: balance; }
+#suplement-meridiana .credits-roles + br { display: none; }
