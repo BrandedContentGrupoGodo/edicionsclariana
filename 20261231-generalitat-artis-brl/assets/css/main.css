@@ -1,0 +1,443 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+#ar-supplement {
+  --rose: #d76578;
+  --light: #ebb2bb;
+  --pale: #f9e8eb;
+  color: #111;
+  background: #fff;
+  font:
+    18px/1.5 Arial,
+    Helvetica,
+    sans-serif;
+  overflow: hidden;
+}
+#ar-supplement * {
+  box-sizing: border-box;
+}
+#ar-supplement :is(p, h1, h2, figure) {
+  margin: 0;
+}
+#ar-supplement img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+#ar-supplement :is(button, input) {
+  font: inherit;
+}
+#ar-supplement .ar-topbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 84px;
+  padding: 20px 85px;
+  font-size: 14px;
+}
+#ar-supplement .ar-topbar nav {
+  position: absolute;
+  right: 24px;
+}
+#ar-supplement .ar-topbar a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+#ar-supplement .ar-topbar a[aria-current] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+#ar-supplement .ar-hero {
+  position: relative;
+  height: clamp(470px, 49vw, 760px);
+  background: #222;
+}
+#ar-supplement .ar-hero > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+#ar-supplement .ar-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 35%, #000c);
+}
+#ar-supplement .ar-title {
+  position: absolute;
+  bottom: 48px;
+  left: 20px;
+  right: 20px;
+  text-align: center;
+  color: #fff;
+}
+#ar-supplement .ar-title p {
+  font-size: clamp(17px, 2.1vw, 27px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+#ar-supplement h1 {
+  font-size: clamp(36px, 4.7vw, 68px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -1px;
+}
+#ar-supplement .ar-intro {
+  background: var(--pale);
+  padding: 36px 20px;
+}
+#ar-supplement .ar-intro p {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: clamp(21px, 2.1vw, 27px);
+  line-height: 1.35;
+}
+#ar-supplement .ar-copy {
+  width: min(800px, calc(100% - 40px));
+  margin: 48px auto;
+}
+#ar-supplement .ar-start {
+  margin-top: 54px;
+}
+#ar-supplement .ar-copy p {
+  margin-bottom: 24px;
+}
+#ar-supplement .ar-copy p:last-child {
+  margin-bottom: 0;
+}
+#ar-supplement .ar-copy h2 {
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+#ar-supplement .ar-byline {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+#ar-supplement .ar-byline time {
+  font-size: 12px;
+  color: #777;
+}
+#ar-supplement .ar-photo {
+  width: min(1000px, calc(100% - 40px));
+  margin: 52px auto;
+}
+#ar-supplement .ar-photo img {
+  width: 100%;
+  aspect-ratio: 1.62;
+  object-fit: cover;
+  border-radius: 30px;
+}
+#ar-supplement .ar-photo figcaption {
+  font-size: 12px;
+  line-height: 1.45;
+  color: #111;
+  margin: 6px 20px 0;
+}
+#ar-supplement .ar-feature {
+  display: grid;
+  grid-template-columns: 58% 42%;
+  background: #4b4b4b;
+  color: white;
+  overflow: hidden;
+}
+#ar-supplement .ar-feature > img {
+  width: 100%;
+  height: 100%;
+  min-height: 310px;
+  object-fit: cover;
+  border-radius: 24px 24px 24px 0;
+}
+#ar-supplement .ar-feature > div {
+  padding: 32px 28px;
+}
+#ar-supplement .ar-feature h2 {
+  font-size: 28px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+#ar-supplement .ar-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  width: 68px;
+  height: 68px;
+  background: #fff;
+  color: #555;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+#ar-supplement .ar-badge span {
+  color: #55b99b;
+}
+#ar-supplement .ar-more {
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  color: var(--light);
+  cursor: pointer;
+  text-align: left;
+  font-size: 18px;
+}
+#ar-supplement .ar-more span {
+  display: inline-block;
+  margin-left: 8px;
+}
+#ar-supplement .ar-more:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#ar-supplement dialog {
+  border: 0;
+  padding: 0;
+  background: var(--pale);
+  color: #111;
+  width: min(760px, calc(100% - 32px));
+  max-width: 760px;
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#ar-supplement dialog::backdrop {
+  background: #000b;
+}
+#ar-supplement .ar-modal {
+  position: relative;
+  padding: 38px 30px 28px;
+}
+#ar-supplement .ar-close {
+  position: absolute;
+  top: 2px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 0;
+  font-size: 30px;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  color: #333;
+  line-height: 1;
+}
+#ar-supplement .ar-modal-photo {
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+#ar-supplement .ar-modal-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 26px 0 20px;
+}
+#ar-supplement .ar-modal-heading .ar-badge {
+  flex-shrink: 0;
+  background: #55b99b;
+  color: #fff;
+}
+#ar-supplement .ar-modal-heading .ar-badge span {
+  color: #fff;
+}
+#ar-supplement .ar-modal h2 {
+  font-size: 27px;
+  line-height: 1.15;
+}
+#ar-supplement .ar-modal p {
+  font-size: 17px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+#ar-supplement .ar-modal .ar-photo-credit {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 0;
+}
+#ar-supplement :is(button, a, input):focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 5px;
+}
+#ar-supplement .ar-share {
+  text-align: center;
+  margin: 64px 20px 0;
+}
+#ar-supplement .ar-share-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid var(--rose);
+  border-radius: 50%;
+  background: white;
+  color: var(--rose);
+  cursor: pointer;
+}
+#ar-supplement .ar-share-button:hover {
+  background: var(--rose);
+  color: white;
+}
+#ar-supplement .ar-share-status {
+  font-size: 16px;
+  margin-top: 12px;
+}
+#ar-supplement .ar-share-status:empty {
+  display: none;
+}
+#ar-supplement .ar-share-fallback {
+  max-width: 550px;
+  margin: 15px auto;
+  font-size: 15px;
+}
+#ar-supplement .ar-share-fallback input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+}
+#ar-supplement .ar-credits {
+  text-align: center;
+  background: #f5f5f5;
+  padding: 30px 20px;
+  margin-top: 50px;
+  font-size: 12px;
+}
+#ar-supplement .ar-credits h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+#ar-supplement .ar-credits p {
+  margin: 6px 0;
+}
+@media (max-width: 600px) {
+  #ar-supplement {
+    font-size: 17px;
+  }
+  #ar-supplement .ar-topbar {
+    min-height: 72px;
+    justify-content: flex-start;
+    padding: 18px 75px 18px 20px;
+    font-size: 11px;
+  }
+  #ar-supplement .ar-topbar nav {
+    right: 15px;
+  }
+  #ar-supplement .ar-hero {
+    height: 450px;
+  }
+  #ar-supplement .ar-title {
+    bottom: 30px;
+  }
+  #ar-supplement h1 {
+    font-size: 36px;
+  }
+  #ar-supplement .ar-copy h2 {
+    font-size: 25px;
+  }
+  #ar-supplement .ar-photo img {
+    border-radius: 18px;
+    aspect-ratio: 1.4;
+  }
+  #ar-supplement .ar-feature {
+    grid-template-columns: 1fr;
+  }
+  #ar-supplement .ar-feature > img {
+    min-height: 0;
+    max-height: 280px;
+    aspect-ratio: 1.4;
+    border-radius: 20px 20px 0 0;
+  }
+  #ar-supplement .ar-feature > div {
+    padding: 26px;
+  }
+  #ar-supplement .ar-feature h2 {
+    max-width: 300px;
+  }
+  #ar-supplement .ar-modal {
+    padding: 38px 20px 24px;
+  }
+  #ar-supplement .ar-modal h2 {
+    font-size: 23px;
+  }
+  #ar-supplement .ar-modal-heading {
+    gap: 10px;
+  }
+  #ar-supplement .ar-modal-heading .ar-badge {
+    width: 52px;
+    height: 52px;
+    font-size: 21px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #ar-supplement .ar-photo.is-visible {
+    animation: ar-arrive 0.9s ease-out both;
+  }
+  #ar-supplement .ar-from-left {
+    --entry: -65px;
+  }
+  #ar-supplement .ar-from-right {
+    --entry: 65px;
+  }
+  @keyframes ar-arrive {
+    from {
+      opacity: 0.2;
+      transform: translateX(var(--entry));
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
+
+#ar-supplement .ar-photo figcaption strong {
+  font-weight: 700;
+}
+#ar-supplement .ar-caption-credit {
+  font-weight: 400;
+}
+
+#ar-supplement .ar-feature .ar-badge {
+  display: block;
+  width: 68px;
+  height: auto;
+  border-radius: 0;
+  background: transparent;
+  object-fit: contain;
+}
+
+#ar-supplement .ar-modal-heading .ar-badge {
+  display: block;
+  height: auto;
+  border-radius: 0;
+  background: transparent;
+  object-fit: contain;
+}
+
+#ar-supplement .ar-feature .ar-badge {
+  width: 100%;
+  max-width: 290px;
+  height: auto;
+}
+#ar-supplement .ar-modal .ar-partners {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  margin: 30px auto 0;
+}
+#ar-supplement .ar-modal .ar-photo-credit {
+  margin: 6px 0 0;
+}
